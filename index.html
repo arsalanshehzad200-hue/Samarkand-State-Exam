@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samarkand State Medical University – State Exam Practice MCQs</title>
+<style>
+:root{--bg:#f4f9f8;--card:#fff;--ink:#12201f;--mut:#5b6f6d;--line:#d5e3e1;--pri:#0f766e;--pri2:#0b5a54;--onpri:#fff;--ok:#157347;--okbg:#e3f5ea;--bad:#b42318;--badbg:#fde8e6;--warn:#9a6700;--warnbg:#fff4d6}
+:root[data-theme=dark]{--bg:#0c1a19;--card:#13302d;--ink:#e7f3f1;--mut:#9bb5b1;--line:#24474a;--pri:#2dd4bf;--pri2:#5eead4;--onpri:#06201d;--ok:#6ee7a0;--okbg:#103a27;--bad:#ff9d93;--badbg:#45201d;--warn:#f5c94d;--warnbg:#3d3210}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+header{display:flex;align-items:center;gap:8px;padding:10px 16px;background:var(--card);border-bottom:2px solid var(--pri);flex-wrap:wrap}
+header .brand{font-family:Georgia,serif;font-weight:700;flex:1;min-width:180px;cursor:pointer}
+main{max-width:1000px;margin:0 auto;padding:16px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+button.p{background:var(--pri);color:var(--onpri);border-color:var(--pri);font-weight:600}
+button.p:hover{background:var(--pri2)}button.d{color:var(--bad);border-color:var(--bad)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px}
+.hero{padding:56px 8px;text-align:center}
+.hero h1{font-size:clamp(28px,6vw,48px)}.hero p{color:var(--mut);font-size:1.2rem;margin:0 0 28px}
+.hero button{font-size:1.1rem;padding:14px 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{flex:1}.mut{color:var(--mut);font-size:.9rem}
+.examtop{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
+.tm{font:700 1.3rem ui-monospace,Consolas,monospace;color:var(--pri)}.tm.low{color:var(--bad)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
+.layout{display:grid;grid-template-columns:1fr 250px;gap:14px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}}
+.qt{font-size:1.15rem;margin:6px 0 16px;white-space:pre-wrap}
+.opt{display:flex;gap:12px;width:100%;text-align:left;margin-bottom:8px;padding:12px 14px;align-items:flex-start}
+.opt b{min-width:26px;height:26px;border-radius:50%;border:1.5px solid var(--pri);color:var(--pri);display:grid;place-items:center;font-size:.85rem;flex:none}
+.opt.sel{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,var(--card));box-shadow:inset 0 0 0 1px var(--pri)}
+.opt.sel b{background:var(--pri);color:var(--onpri)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px}
+.nav button{padding:6px 0;font-size:.85rem}
+.nav .ans{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.nav .mk{box-shadow:0 0 0 2px var(--warn)}.nav .cur{outline:3px solid var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat{padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}.stat b{display:block;font:700 1.6rem Georgia,serif}
+.badge{padding:2px 8px;border-radius:20px;font-size:.8rem}.badge.ok{background:var(--okbg);color:var(--ok)}.badge.warn{background:var(--warnbg);color:var(--warn)}
+input[type=text],input[type=password],textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:56px;resize:vertical}.qq{min-height:90px}
+.oi{display:flex;gap:8px;align-items:center;margin-top:6px}.oi span{width:70px;font-size:.8rem;color:var(--ok);flex:none}
+pre{white-space:pre-wrap;font-size:.8rem;background:var(--bg);padding:8px;border-radius:8px}
+.wl{color:var(--warn);font-size:.9rem;margin:6px 0 0;padding-left:18px}
+#modal{position:fixed;inset:0;background:#0007;display:none;place-items:center;z-index:20;padding:16px}
+#modal.on{display:grid}#modal .card{max-width:420px;width:100%}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand" data-a="home">Samarkand State Medical University</div>
+  <button data-a="subjects">Subjects</button>
+  <button data-a="admin">Admin</button>
+  <button data-a="theme" aria-label="Toggle light and dark mode">Light/Dark</button>
+</header>
+<main id="app"></main>
+<div id="modal"><div class="card"><p id="mmsg"></p><div class="row"><span class="sp"></span><button data-a="mno">Cancel</button><button class="p" data-a="myes" id="myes">OK</button></div></div></div>
+
+<script>
+/* FIREBASE CONFIG (safe to be public; the Firestore rules protect the data). Set to null to use this device only. */
+window.SMU_FIREBASE={
+  apiKey:"AIzaSyCCOXQADDi-PezC51WlvM5ZENkfLWqL_f4",
+  authDomain:"smu-practice-exam.firebaseapp.com",
+  projectId:"smu-practice-exam",
+  storageBucket:"smu-practice-exam.firebasestorage.app",
+  messagingSenderId:"720609295982",
+  appId:"1:720609295982:web:2812cba61010f9223eb07f"
+};
+</script>
+<script>
+/* ===== Show any script error on the page (so it can be reported) ===== */
+window.addEventListener('error',e=>{const m=document.getElementById('app');if(m)m.insertAdjacentHTML('afterbegin','<div class="card" style="border-color:var(--bad);color:var(--bad)"><b>Script error:</b> '+String(e.message||'unknown').replace(/</g,'&lt;')+' (line '+(e.lineno||'?')+')</div>')});
+function loadMammoth(){return new Promise((ok,no)=>{if(window.mammoth)return ok();const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js';s.onload=()=>window.mammoth?ok():no(new Error('reader not available'));s.onerror=()=>no(new Error('Could not download the DOCX reader. Check your internet connection and try again.'));document.head.appendChild(s)})}
+/* ===== Settings ===== */
+const ADMIN_PIN='1234';           // CHANGE THIS. Local-only gate; real protection comes with Firebase Auth.
+const SEC_PER_Q=15;               // 15 seconds per question
+
+/* ===== Helpers ===== */
+const $=s=>document.querySelector(s), app=$('#app'), L='ABCDEF';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);
+const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){alert('Browser storage is full or blocked.');return false}}};
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fmt(ms){const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')}
+let banks=store.get('smu_banks',{}), S=store.get('smu_session',null), T=null, admin=false, pending=null, rfilter='all';
+let pubJson={};   // published banks (from questions.json), kept to tell them apart from this-device-only banks
+const saveS=()=>store.set('smu_session',S);
+const saveBanks=()=>{const o={};Object.keys(banks).forEach(n=>{if(JSON.stringify(banks[n])!==pubJson[n])o[n]=banks[n]});return store.set('smu_banks',o)};
+function mergePub(p,force){if(!p||typeof p!=='object'||Array.isArray(p))return;Object.keys(p).forEach(n=>{if(Array.isArray(p[n])){pubJson[n]=JSON.stringify(p[n]);if(force||!banks[n])banks[n]=p[n]}})}
+function waitFB(){return new Promise(r=>{if(window.FB_DONE)return r();addEventListener('fbready',()=>r());setTimeout(r,7000)})}
+async function loadCloud(){await waitFB();if(!window.FB)return false;try{const p=await window.FB.load();try{localStorage.setItem('smu_pub',JSON.stringify(p))}catch(e){}mergePub(p,true);return true}catch(e){return false}}
+function loadJson(){return(typeof fetch==='function'?fetch('questions.json?v='+Date.now(),{cache:'no-store'}):Promise.reject(new Error('nofetch'))).then(r=>r.ok?r.json():Promise.reject(new Error('none'))).then(p=>{p=p.subjects||p;try{localStorage.setItem('smu_pub',JSON.stringify(p))}catch(e){}mergePub(p)}).catch(()=>{mergePub(store.get('smu_pub',null))})}
+function loadPub(){return Promise.race([loadCloud().then(ok=>ok||loadJson()),new Promise(r=>setTimeout(()=>{mergePub(store.get('smu_pub',null));r()},9000))])}
+async function cloud(names){if(!window.FB||!window.FB.user())return;const set=t=>{const x=document.getElementById('cst');if(x)x.textContent=t};
+  try{set('Saving online…');for(const n of names){const qs=banks[n]&&banks[n].length?banks[n]:null;await window.FB.saveSubject(n,qs);if(qs)pubJson[n]=JSON.stringify(qs);else delete pubJson[n]}saveBanks();
+    if(document.getElementById('cst')&&!pending)adminView();set('Saved online ✓')}
+  catch(e){alert('Could not save online: '+(e.code||e.message)+'\nCheck that you are signed in with the admin email and that the Firestore rules are published.');set('Not saved online')}}
+const qmap=n=>Object.fromEntries((banks[n]||[]).map(q=>[q.id,q]));
+let mcb=null; function ask(msg,cb,label){$('#mmsg').textContent=msg;$('#myes').textContent=label||'OK';mcb=cb;$('#modal').classList.add('on')}
+
+/* ===== DOCX parser: structure-based (numbering and "?" are optional). First option = correct answer ===== */
+const MARK=/^[*=~]+\s*/, LBL=/^(?:([A-Fa-f])[.)]\s*|(\d{1,2})(?:\.\s+|\)\s*))/, SECT=/^(task|situation task|situational tasks?)\b/i;
+const cleanT=s=>String(s).replace(/^[\s*=~]+/,'').replace(/[\s*~]+$/,'').trim();   // never show * = ~ at the edges of an option
+const looksQ=s=>/[?:]\s*$|_{2,}|\.{3,}\s*$|…\s*$/.test(s);
+function classify(raw){
+  if(SECT.test(raw)&&raw.length<40&&!/^\d/.test(raw)&&!/[?:]\s*$/.test(raw))return{raw,k:'S'};
+  const m=raw.match(MARK);
+  if(m){const c=m[0].trim()[0];return{raw,k:c==='~'?'W':'F',text:raw.replace(MARK,'').trim()}}
+  if(/^\d{1,2}(?:\s*[,.;]\s*\d{1,2})+\s*[,.;]?$/.test(raw))return{raw,k:'C',text:raw};
+  const n=raw.match(/^(\d{1,4})(?:\.\s+|\)\s*)(.*\S)/);if(n)return{raw,k:'N',n:+n[1],text:n[2]};
+  const a=raw.match(/^([A-Fa-f])[.)]\s*(.*\S)/);if(a)return{raw,k:'L',letter:a[1].toUpperCase(),text:raw};
+  return{raw,k:'P',text:raw};
+}
+function parseMCQ(text){
+  const items=text.split(/\r?\n/).map(l=>l.replace(/[\u200b-\u200d\ufeff]/g,'').trim()).filter(Boolean).map(classify);
+  const out=[],ignored=[];let cur=null,section='Questions',lastNum=0,numMode=false,lastOptNum=0;
+  const stmtRun=j=>{const f=items[j];if(!f||f.k!=='N'||f.n!==1)return 0;let e=j,exp=1;
+    while(e<items.length){const x=items[e];
+      if(x.k==='N'&&x.n>=exp&&x.n<=exp+1){exp=x.n+1;e++;continue}
+      const nx=items[e+1];
+      if(x.k==='P'&&nx&&((nx.k==='N'&&nx.n>=exp&&nx.n<=exp+1)||(nx.k==='C'&&x.raw.length<40))){e++;continue}
+      break}
+    return(exp-1>=2&&items[e]&&items[e].k==='C'&&items[e+1]&&items[e+1].k==='C')?e:0};
+  const isOptStart=j=>{const t=items[j],n=items[j+1];if(!t)return false;
+    if(t.k==='F'||t.k==='C')return true;
+    if(t.k==='L')return t.letter==='A'&&!!n&&n.k==='L'&&n.letter==='B';
+    if(t.k==='N')return t.n===1&&!!n&&n.k==='N'&&n.n===2&&!stmtRun(j);
+    return false};
+  const stemAhead=i=>{for(let k=1;k<=3;k++){if(isOptStart(i+k)||stmtRun(i+k))return true;const x=items[i+k];if(!x||!(x.k==='P'||x.k==='L'||x.k==='N'))return false}return false};
+  const flush=()=>{if(cur){out.push(cur);cur=null}};
+  const mk=(sec)=>({section:sec,number:null,raw:[],stem:[],opts:[],warn:[],infer:false,stmtCount:0});
+  const add=(t)=>{const txt=(t.k==='F'||t.k==='W')?t.text:t.raw;cur.raw.push(t.raw);cur.opts.push({text:txt,mark:(t.k==='F'||t.k==='W')?t.raw.trim()[0]:((m=>m?m[0].trim()[0]:null)(txt.replace(LBL,'').match(MARK))),lab:(m=>m&&(m[1]||m[2])||null)(txt.match(LBL))})};
+  for(let i=0;i<items.length;i++){
+    const t=items[i];
+    if(t.k==='S'){flush();section=t.raw;lastNum=0;continue}
+    const se=stmtRun(i);
+    if(se){if(!cur||cur.opts.length){flush();cur=mk(section);cur.warn.push('No question statement found before the numbered statements')}
+      for(let x=i;x<se;x++){const it=items[x];cur.raw.push(it.raw);if(it.k==='N'){cur.stem.push(it.raw);cur.stmtCount++}else cur.stem[cur.stem.length-1]+=' '+it.raw}
+      i=se-1;continue}
+    if(t.k==='C'){if(!cur){cur=mk(section);cur.warn.push('Answer line with no question statement')}add(t);continue}
+    const nextOS=isOptStart(i+1)||!!stmtRun(i+1);
+    if(isOptStart(i)){
+      if(!cur||cur.opts.length){flush();cur=mk(section);cur.warn.push('No question statement found before this option')}
+      numMode=t.k==='N';lastOptNum=t.n||0;add(t);cur.labeled=(t.k==='L'||t.k==='N');continue}
+    if(t.k==='W'){if(!cur){cur=mk(section);cur.warn.push('Wrong-option line (~) with no question statement')}add(t);continue}
+    if(cur&&cur.opts.length){
+      if(t.k==='N'&&numMode&&t.n===lastOptNum+1){lastOptNum=t.n;add(t);continue}
+      if(t.k==='L'&&t.letter===L[cur.opts.length]&&!nextOS){add(t);continue}}
+    let text=t.k==='N'?t.text:t.raw,num=t.k==='N'?t.n:null;
+    const qp=text.match(/^Q(?:uestion)?\s*(\d+)\s*[.):\-]\s*(.*\S)/i);if(qp){num=+qp[1];text=qp[2]}
+    let isStem;
+    if(!cur)isStem=nextOS||stemAhead(i)||looksQ(text)||t.k==='N';
+    else if(!cur.opts.length)isStem=nextOS||stemAhead(i);
+    else isStem=nextOS||(t.k==='N'&&!numMode&&lastNum>0&&t.n===lastNum+1)||(looksQ(text)&&cur.opts.length>=2)||(cur.labeled&&stemAhead(i));
+    if(!isStem&&cur&&cur.labeled&&cur.opts.length&&(t.k==='P'||t.k==='L')){const lo=cur.opts[cur.opts.length-1];lo.text+=' '+t.raw;cur.raw.push(t.raw);if(!cur.wrapped){cur.wrapped=1;cur.warn.push('An option continued on a second line and was joined — verify')}continue}
+    if(isStem){
+      if(cur&&!cur.opts.length){cur.stem.push(text);cur.raw.push(t.raw);continue}
+      flush();cur=mk(section);cur.number=num;if(num)lastNum=num;cur.stem=[text];cur.raw=[t.raw];cur.infer=!(nextOS||stemAhead(i));continue}
+    if(cur){if(!cur.opts.length)cur.infer=true;add(t);continue}
+    ignored.push(t.raw);
+  }
+  flush();
+  out.forEach(q=>{
+    if(q.stem.length-q.stmtCount>1&&q.infer)q.warn.push('Question statement spans '+(q.stem.length-q.stmtCount)+' lines — check it is complete');
+    q.q=q.stem.join('\n').trim();
+    if(!q.q)q.warn.push('No question statement found');else if(q.q.length<8)q.warn.push('Question statement is very short');
+    if(q.infer)q.warn.push('No option markers/labels: question boundary was inferred from punctuation — verify');
+    const n=q.opts.length,labs=q.opts.map(o=>o.lab);
+    const seqL=n>=2&&labs.every((l,i)=>l&&isNaN(l)&&l.toUpperCase()===L[i]),seqN=n>=2&&labs.every((l,i)=>l&&+l===i+1);
+    if(seqL||seqN)q.opts.forEach(o=>{o.text=o.text.replace(LBL,'').trim()});
+    else if(labs.filter(Boolean).length>=2||(labs[0]&&(labs[0].toUpperCase()==='A'||labs[0]==='1')))q.warn.push('Possible source labels (A./1.) not removed because they are not a clean A,B,C… sequence — verify');
+    q.opts.forEach(o=>{o.text=cleanT(o.text)});
+    if(n<2)q.warn.push('Only '+n+' option(s) found');
+    if(n>6)q.warn.push('More than 6 options ('+n+') — a following question may have been merged');
+    if(n&&q.opts[0].mark==='~')q.warn.push('First option is marked ~ (wrong) but the rule says first = correct');
+    q.opts.slice(1).forEach((o,j)=>{if(o.mark==='='||o.mark==='*')q.warn.push('Option '+(j+2)+' has = or * but is not first')});
+    if(q.opts.some(o=>!o.text))q.warn.push('Empty option text');
+    const tl=q.opts.map(o=>o.text.toLowerCase());if(new Set(tl).size!==tl.length)q.warn.push('Duplicate option text');
+    q.hard=!q.q||n<2||n>6||q.opts.some(o=>!o.text);
+    q.conf=q.warn.length?(q.infer||!q.q?'Low':'Medium'):'High';
+  });
+  return{items:out,ignored};
+}
+
+/* ===== Views ===== */
+function home(){clearInterval(T);app.innerHTML=`<div class="hero"><h1>Samarkand State Medical University</h1><p>State Exam Practice MCQs</p><button class="p" data-a="subjects">Start Practicing</button>${S&&!S.done?'<p style="margin-top:24px"><button data-a="exam">Resume exam in progress</button></p>':''}</div>`}
+function subjects(){clearInterval(T);const names=Object.keys(banks).sort();
+  app.innerHTML=`<h2>Choose a subject</h2>`+(names.length?`<div class="grid">${names.map(n=>`<div class="card"><h3>${esc(n)}</h3><p class="mut">${banks[n].length} questions<br>Time: ${fmt(banks[n].length*SEC_PER_Q*1000)} (${SEC_PER_Q} s per question)</p><button class="p" data-a="start" data-v="${esc(n)}" ${banks[n].length?'':'disabled'}>Start exam</button></div>`).join('')}</div>`:`<div class="card">No question banks yet. Open <b>Admin</b> and upload a DOCX file.</div>`)}
+function start(n){const qs=banks[n];if(!qs||!qs.length)return;const go=()=>{const now=Date.now();
+  S={subject:n,startAt:now,endAt:now+qs.length*SEC_PER_Q*1000,total:qs.length,order:shuffle(qs).map(q=>({id:q.id,opts:shuffle(q.opts.map(o=>o.id))})),ans:{},mark:{},idx:0,done:false};saveS();exam()};
+  if(S&&!S.done)ask('An exam is already in progress. Abandon it and start a new one?',go,'Start new');else go()}
+function exam(){
+  if(!S||S.done)return home();clearInterval(T);
+  const qm=qmap(S.subject);S.order=S.order.filter(o=>qm[o.id]);S.total=S.order.length;if(!S.total){S=null;try{localStorage.removeItem('smu_session')}catch(e){}return home()}S.idx=Math.max(0,Math.min(+S.idx||0,S.total-1));
+  const cur=S.order[S.idx],q=qm[cur.id],om=Object.fromEntries(q.opts.map(o=>[o.id,o.t]));
+  app.innerHTML=`<div class="examtop"><div class="row"><b>${esc(S.subject)}</b><span class="sp"></span><span class="tm" id="tm"></span></div><div class="bar"><i id="bar"></i></div></div>
+  <div class="layout"><div class="card"><div class="row mut"><span>Question ${S.idx+1} of ${S.total}</span><span class="sp"></span><button data-a="mark">${S.mark[q.id]?'Unmark review':'Mark for review'}</button></div>
+  <p class="qt">${esc(q.q)}</p>
+  ${cur.opts.map((id,i)=>`<button class="opt ${S.ans[q.id]===id?'sel':''}" data-a="opt" data-v="${id}"><b>${L[i]}</b><span>${esc(om[id])}</span></button>`).join('')}
+  <div class="row" style="margin-top:14px"><button data-a="prev" ${S.idx?'':'disabled'}>Previous</button><button data-a="next" ${S.idx<S.total-1?'':'disabled'}>Next</button><span class="sp"></span><button class="p" data-a="submit">Submit examination</button></div></div>
+  <div class="card"><b>Questions</b><p class="mut">Answered ${Object.keys(S.ans).length} · Marked ${Object.values(S.mark).filter(Boolean).length} · Left ${S.total-Object.keys(S.ans).length}</p>
+  <div class="nav">${S.order.map((o,i)=>`<button data-a="go" data-v="${i}" class="${S.ans[o.id]?'ans':''} ${S.mark[o.id]?'mk':''} ${i===S.idx?'cur':''}">${i+1}</button>`).join('')}</div>
+  <p class="mut">Filled = answered · Amber ring = marked</p></div></div>`;
+  T=setInterval(tick,250);tick()}
+function tick(){if(!S||S.done)return clearInterval(T);const rem=S.endAt-Date.now(),el=$('#tm');
+  if(rem<=0)return finish();if(el){el.textContent=fmt(rem);el.classList.toggle('low',rem<60000);$('#bar').style.width=(rem/(S.total*SEC_PER_Q*1000)*100)+'%'}}
+function finish(){clearInterval(T);S.done=true;S.finishedAt=Math.min(Date.now(),S.endAt);saveS();results()}
+function results(){
+  if(!S||!S.done)return home();const qm=qmap(S.subject);let c=0,w=0,u=0;
+  const rows=S.order.map((o,i)=>{const q=qm[o.id];if(!q)return null;const a=S.ans[q.id],st=!a?'u':a===q.correct?'c':'w';st==='c'?c++:st==='w'?w++:u++;return{o,q,a,st,i}}).filter(Boolean);
+  const n=rows.length,pct=n?(c/n*100).toFixed(1):'0.0',used=S.finishedAt-S.startAt;
+  app.innerHTML=`<h2>Results – ${esc(S.subject)}</h2><div class="stats">
+  <div class="stat"><span class="mut">Total</span><b>${n}</b></div><div class="stat"><span class="mut">Correct</span><b style="color:var(--ok)">${c}</b></div>
+  <div class="stat"><span class="mut">Incorrect</span><b style="color:var(--bad)">${w}</b></div><div class="stat"><span class="mut">Unattempted</span><b>${u}</b></div>
+  <div class="stat"><span class="mut">Score</span><b>${c} / ${n}</b></div><div class="stat"><span class="mut">Percentage</span><b>${pct}%</b></div>
+  <div class="stat"><span class="mut">Time taken</span><b>${fmt(used)}</b></div></div>
+  <div class="row" style="margin:16px 0"><button class="${rfilter==='all'?'p':''}" data-a="filter" data-v="all">All</button><button class="${rfilter==='w'?'p':''}" data-a="filter" data-v="w">Incorrect</button><button class="${rfilter==='u'?'p':''}" data-a="filter" data-v="u">Unattempted</button><span class="sp"></span><button data-a="subjects">New exam</button></div>
+  ${rows.filter(r=>rfilter==='all'||r.st===rfilter).map(r=>{const om=Object.fromEntries(r.q.opts.map(x=>[x.id,x.t]));
+   return `<div class="card"><div class="row"><b>Question ${r.i+1}</b><span class="badge ${r.st==='c'?'ok':'warn'}">${r.st==='c'?'Correct':r.st==='w'?'Incorrect':'Not attempted'}</span></div><p class="qt">${esc(r.q.q)}</p>
+   ${r.o.opts.map((id,j)=>`<div class="opt ${id===r.q.correct?'right':id===r.a?'wrong':''}"><b>${L[j]}</b><span>${esc(om[id])}${id===r.a?' <em>(your answer)</em>':''}${id===r.q.correct?' <em>(correct)</em>':''}</span></div>`).join('')}</div>`}).join('')}`}
+
+/* ===== Admin ===== */
+function adminView(){
+  if(window.FB)admin=!!window.FB.user();
+  if(!admin){app.innerHTML=window.FB?`<div class="card" style="max-width:380px"><h3>Administrator sign in</h3><input type="text" id="em" placeholder="Admin email" autocapitalize="off" style="margin-bottom:8px"><input type="password" id="pw" placeholder="Password"><div class="row" style="margin-top:10px"><button class="p" data-a="fblogin">Sign in</button></div></div>`:`<div class="card" style="max-width:360px"><h3>Administrator</h3><input type="password" id="pin" placeholder="PIN"><div class="row" style="margin-top:10px"><button class="p" data-a="login">Sign in</button></div>${window.SMU_FIREBASE&&window.FB_ERR?'<p style="color:var(--bad)">Online database could not start: '+esc(window.FB_ERR)+'</p>':''}</div>`;return}
+  const names=Object.keys(banks).sort();
+  const pubCard=window.FB?`<div class="card"><b>Online database</b> <span class="badge ok">connected</span> <span class="mut" id="cst"></span><p class="mut">Imported questions are saved online automatically, so every student sees them. Signed in as ${esc(window.FB.user().email||'')}.</p><div class="row"><button data-a="cloudall">Save all subjects online</button><button data-a="fblogout">Sign out</button></div></div>`:`<div class="card"><b>Publish for everyone</b><p class="mut">Online database is not connected, so questions are saved on this device only. You can download <code>questions.json</code> and upload it to GitHub as a backup.</p><button data-a="export">Download questions.json</button></div>`;
+  app.innerHTML=`<h2>Administrator</h2><div class="card"><b>Upload DOCX question files</b><p class="mut">Choose one file or many at once (select several in the file picker). Each file becomes a subject named after the file. Nothing is saved until you press Import all.</p><input type="file" id="f" accept=".docx" multiple></div>
+  ${pubCard}
+  <div id="prev">${pending?previewHTML():''}</div>
+  <h3>Question banks</h3>${names.length?names.map(n=>`<div class="card"><div class="row"><b>${esc(n)}</b><span class="mut">${banks[n].length} questions</span><span class="badge ${pubJson[n]===JSON.stringify(banks[n])?'ok':'warn'}">${pubJson[n]===JSON.stringify(banks[n])?'published':'this device only'}</span><span class="sp"></span><button data-a="rename" data-v="${esc(n)}">Rename</button><button data-a="manage" data-v="${esc(n)}">Manage questions</button><button class="d" data-a="delsub" data-v="${esc(n)}">Delete subject</button></div><div id="m_${esc(n)}"></div></div>`).join(''):'<p class="mut">Empty.</p>'}`;
+  $('#f').onchange=onFile}
+async function onFile(e){const fl=[...e.target.files];if(!fl.length)return;
+  const pv=$('#prev');if(pv)pv.innerHTML='<div class="card">Reading '+fl.length+' file(s)… please wait</div>';
+  try{await loadMammoth()}catch(err){alert(err.message);return adminView()}
+  const list=[],fails=[];
+  for(const f of fl){try{const r=await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()});
+    const name=f.name.replace(/\.docx$/i,'').replace(/[_-]+/g,' ').trim().replace(/\b\w/g,c=>c.toUpperCase());
+    const res=parseMCQ(r.value);list.push({name,file:f.name,items:res.items,ignored:res.ignored})}catch(err){fails.push(f.name+' ('+err.message+')')}}
+  if(fails.length)alert('Could not read:\n'+fails.join('\n'));
+  pending=list.length?list:null;adminView()}
+function previewHTML(){const P=pending,tot=P.reduce((s,p)=>s+p.items.length,0),bad=P.reduce((s,p)=>s+p.items.filter(q=>q.warn.length).length,0),hard=P.reduce((s,p)=>s+p.items.filter(q=>q.hard).length,0);
+  return `<div class="card"><b>Ready to import</b><p>${P.length} file(s) · ${tot} questions · <span class="badge warn">${bad} to check (optional, still imported)</span>${hard?' <span class="badge warn">'+hard+' with a real error will be skipped</span>':''}</p>
+  <div class="row"><button class="p" data-a="import">Import all</button><button data-a="cancel">Cancel</button></div><p class="mut">Everything is ticked by default and the first option is always the correct answer. Open "Review / edit" on a file only if you want to check it.</p></div>`+
+  P.map((p,fi)=>{const b=p.items.filter(q=>q.warn.length).length;
+    return `<div class="card"><div class="row"><b>${esc(p.file)}</b><span class="mut">${p.items.length} questions · ${b} to check</span></div>${p.items.length?'':'<p class="mut">No questions found in this file. Each question must be followed by its options (first option marked * or =, labelled A., or numbered 1.).</p>'}<label class="mut">Subject name</label><input type="text" class="sname" data-f="${fi}" value="${esc(p.name)}">${p.ignored&&p.ignored.length?`<details><summary class="mut">${p.ignored.length} line(s) before the first question were not used</summary><pre>${esc(p.ignored.join('\n'))}</pre></details>`:''}${p.items.length?`<div class="row" style="margin-top:8px"><button data-a="showf" data-v="${fi}">Review / edit questions</button></div>`:''}</div><div class="fq" id="fq${fi}"></div>`}).join('')}
+function cardsHTML(fi){const p=pending[fi];
+  return `<div class="row" style="margin:8px 0"><button data-a="selall" data-v="${fi}">Select all</button><button data-a="selnone" data-v="${fi}">Select none</button><span class="mut">Edit any text, or untick a question to skip it.</span></div>`+
+  p.items.map((q,i)=>`<div class="card pq"><div class="row"><label><input type="checkbox" ${q.hard?'':'checked'}> Include</label><b>${esc(q.section)} · item ${i+1}${q.number?' (numbered '+q.number+')':' (no number)'}</b><span class="badge ${q.warn.length?'warn':'ok'}">${q.warn.length?'Check (optional)':'OK'}</span><span class="mut">${q.opts.length} options · confidence: ${q.conf}</span></div>
+  <details><summary class="mut">Original extracted text</summary><pre>${esc(q.raw.join('\n'))}</pre></details>
+  <textarea class="qq">${esc(q.q)}</textarea>${q.opts.map((o,j)=>`<div class="oi"><span>${j?'':'✓ Correct'}</span><input type="text" class="oo" value="${esc(o.text)}"></div>`).join('')}
+  ${q.warn.length?`<ul class="wl">${q.warn.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}</div>`).join('')}
+function doImport(){
+  const names=pending.map((p,fi)=>(document.querySelector('.sname[data-f="'+fi+'"]').value||'').trim());
+  if(names.some(n=>!n))return alert('Every file needs a subject name.');
+  const key=(q,o)=>[q,o[0]].concat(o.slice(1).sort()).join('\u0001'),added={};let skipped=0,dupes=0;
+  pending.forEach((p,fi)=>{const name=names[fi],box=document.getElementById('fq'+fi);let list=[];
+    if(box&&box.dataset.r)box.querySelectorAll('.pq').forEach(c=>{if(!c.querySelector('input[type=checkbox]').checked)return;list.push({q:c.querySelector('.qq').value.trim(),o:[...c.querySelectorAll('.oo')].map(x=>cleanT(x.value))})});
+    else p.items.forEach(q=>{if(!q.hard)list.push({q:q.q,o:q.opts.map(o=>cleanT(o.text))})});
+    const have=new Set((banks[name]||[]).map(q=>key(q.q,[q.opts.find(o=>o.id===q.correct).t].concat(q.opts.filter(o=>o.id!==q.correct).map(o=>o.t)))));
+    list.forEach(({q,o})=>{if(!q||o.length<2||o.length>6||o.some(x=>!x)){skipped++;return}
+      if(have.has(key(q,o))){dupes++;return}
+      const opts=o.map(t=>({id:uid(),t}));(added[name]=added[name]||[]).push({id:uid(),q,opts,correct:opts[0].id})})});
+  const summary=Object.keys(added).map(n=>n+' ('+added[n].length+')');
+  Object.keys(added).forEach(n=>{banks[n]=(banks[n]||[]).concat(added[n])});saveBanks();pending=null;cloud(Object.keys(added));
+  alert((summary.length?'Imported: '+summary.join(', ')+'.':'Nothing new to import.')+(dupes?'\nSkipped '+dupes+' question(s) already in the subject.':'')+(skipped?'\nSkipped '+skipped+' with an empty/invalid option list.':''));adminView()}
+function manage(n){const box=document.getElementById('m_'+n);if(box.innerHTML){box.innerHTML='';return}
+  box.innerHTML=banks[n].map((q,i)=>`<div class="row" style="border-top:1px solid var(--line);padding:6px 0"><span class="mut">${i+1}.</span><span class="sp">${esc(q.q)}<br><span class="mut">✓ ${esc(q.opts[0].t)}</span></span><button class="d" data-a="delq" data-v="${esc(n)}|${q.id}">Delete</button></div>`).join('')}
+
+/* ===== Events ===== */
+document.addEventListener('click',e=>{try{clickH(e)}catch(err){fatal(err)}});
+function clickH(e){const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;
+  if(a==='fblogin'){window.FB.login($('#em').value.trim(),$('#pw').value).then(()=>{admin=true;adminView()}).catch(x=>alert('Sign-in failed: '+(x.code||x.message)));return}
+  if(a==='fblogout'){window.FB.logout().then(()=>{admin=false;adminView()});return}
+  if(a==='cloudall'){cloud(Object.keys(banks));return}
+  if(a==='export'){const blob=new Blob([JSON.stringify({version:1,exported:new Date().toISOString(),subjects:banks})],{type:'application/json'}),u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='questions.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);return}
+  if(a==='reset'){try{localStorage.removeItem('smu_session')}catch(x){}S=null;home();return}
+  if(a==='myes'){$('#modal').classList.remove('on');const f=mcb;mcb=null;f&&f();return}
+  if(a==='mno'){$('#modal').classList.remove('on');mcb=null;return}
+  if(a==='home')home();else if(a==='subjects')subjects();else if(a==='start')start(v);else if(a==='exam')exam();
+  else if(a==='admin')adminView();else if(a==='theme'){const d=document.documentElement;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';store.set('smu_theme',d.dataset.theme)}
+  else if(a==='opt'){S.ans[S.order[S.idx].id]=v;saveS();exam()}
+  else if(a==='prev'){S.idx--;saveS();exam()}else if(a==='next'){S.idx++;saveS();exam()}else if(a==='go'){S.idx=+v;saveS();exam()}
+  else if(a==='mark'){const id=S.order[S.idx].id;S.mark[id]=!S.mark[id];saveS();exam()}
+  else if(a==='submit'){const left=S.total-Object.keys(S.ans).length;ask('Submit the examination now? '+(left?left+' question(s) are unanswered. ':'')+'You cannot change answers afterwards.',finish,'Submit')}
+  else if(a==='filter'){rfilter=v;results()}
+  else if(a==='login'){if($('#pin').value===ADMIN_PIN){admin=true;adminView()}else alert('Wrong PIN.')}
+  else if(a==='import')doImport();else if(a==='selall'||a==='selnone'){document.querySelectorAll('#fq'+v+' .pq input[type=checkbox]').forEach(c=>c.checked=a==='selall')}else if(a==='showf'){const bx=document.getElementById('fq'+v);if(!bx.dataset.r){bx.innerHTML=cardsHTML(+v);bx.dataset.r=1}else bx.style.display=bx.style.display==='none'?'':'none'}
+  else if(a==='cancel'){pending=null;adminView()}
+  else if(a==='manage')manage(v);
+  else if(a==='delq'){const[n,id]=v.split('|');ask('Delete this question?',()=>{banks[n]=banks[n].filter(q=>q.id!==id);saveBanks();adminView();cloud([n])},'Delete')}
+  else if(a==='delsub')ask('Delete the whole subject "'+v+'" and all its questions?',()=>{delete banks[v];saveBanks();adminView();cloud([v])},'Delete');
+  else if(a==='rename'){const nn=prompt('New subject name',v);if(nn&&nn.trim()&&nn!==v){banks[nn.trim()]=(banks[nn.trim()]||[]).concat(banks[v]);delete banks[v];saveBanks();adminView();cloud([v,nn.trim()])}}
+}
+const th=store.get('smu_theme',matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=th;
+function fatal(err){clearInterval(T);app.innerHTML='<div class="card" style="border-color:var(--bad)"><b style="color:var(--bad)">Something went wrong</b><p>'+esc(err&&err.message||err)+'</p><pre>'+esc(String(err&&err.stack||'').split('\n').slice(0,4).join('\n'))+'</pre><button class="p" data-a="reset">Clear saved exam and go Home</button></div>'}
+function sane(){
+  if(!banks||typeof banks!=='object'||Array.isArray(banks))banks={};
+  Object.keys(banks).forEach(k=>{if(!Array.isArray(banks[k]))delete banks[k]});
+  let fixed=false;Object.values(banks).forEach(qs=>qs.forEach(q=>(q.opts||[]).forEach(o=>{const c=cleanT(o.t);if(c!==o.t){o.t=c;fixed=true}})));if(fixed)saveBanks();
+  if(S&&(typeof S!=='object'||!Array.isArray(S.order)||!banks[S.subject]||!S.order.some(o=>o&&qmap(S.subject)[o.id]))){S=null;try{localStorage.removeItem('smu_session')}catch(e){}}}
+app.innerHTML='<p class="mut">Loading…</p>';
+loadPub().then(()=>{try{sane();if(S&&!S.done)exam();else home()}catch(err){fatal(err)}});
+</script>
+<script type="module">
+(async()=>{try{const C=window.SMU_FIREBASE;if(!C)return;
+ const B='https://www.gstatic.com/firebasejs/10.12.2/';
+ const [A,F,U]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-firestore.js'),import(B+'firebase-auth.js')]);
+ const app=A.initializeApp(C),db=F.getFirestore(app),au=U.getAuth(app),col=F.collection(db,'banks'),CH=250000;
+ await new Promise(r=>{const u=U.onAuthStateChanged(au,()=>{u();r()})});
+ const idOf=(n,k)=>btoa(unescape(encodeURIComponent(n))).replace(/[^A-Za-z0-9]/g,'').slice(0,80)+'_'+k;
+ window.FB={
+  user:()=>au.currentUser,
+  login:(e,p)=>U.signInWithEmailAndPassword(au,e,p),
+  logout:()=>U.signOut(au),
+  async load(){const s=await F.getDocs(col),g={};s.forEach(d=>{const x=d.data();(g[x.name]=g[x.name]||[]).push(x)});const o={};Object.keys(g).forEach(n=>{try{o[n]=JSON.parse(g[n].sort((a,b)=>a.k-b.k).map(x=>x.json).join(''))}catch(e){}});return o},
+  async saveSubject(name,qs){const old=await F.getDocs(F.query(col,F.where('name','==',name))),b=F.writeBatch(db);old.forEach(d=>b.delete(d.ref));
+   if(qs&&qs.length){const j=JSON.stringify(qs);for(let k=0,i=0;i<j.length;k++,i+=CH)b.set(F.doc(db,'banks',idOf(name,k)),{name,k,json:j.slice(i,i+CH),count:qs.length,updated:Date.now()})}
+   await b.commit()}
+ };
+}catch(e){window.FB_ERR=String(e&&e.message||e)}finally{window.FB_DONE=true;window.dispatchEvent(new Event('fbready'))}})();
+</script>
+</body>
+</html>
